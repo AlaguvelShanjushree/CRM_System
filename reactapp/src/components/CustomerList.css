@@ -1,0 +1,122 @@
+.customer-list-container {
+  background-color: #f0f8ff;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 900px;
+  margin: 40px auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.customer-list-title {
+  text-align: center;
+  color: black;
+  font-size: 2.7rem;
+  margin-bottom: 10px;
+}
+
+.customer-list-intro {
+  text-align: center;
+  font-size: 1.1rem;
+  color: black;
+  background: #e6f2ff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 8px rgba(0, 64, 128, 0.1);
+  line-height: 1.5;
+  font-weight: 500;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.customer-list-intro:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 64, 128, 0.2);
+}
+
+
+.customer-details-intro {
+  text-align: center;
+  font-size: 1.1rem;
+  color: #004080;
+  background: #e6f2ff;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 8px rgba(0, 64, 128, 0.1);
+  line-height: 1.5;
+  font-weight: 500;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.customer-details-intro:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(0, 64, 128, 0.2);
+}
+
+
+.loading, .empty-message {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #666;
+  padding: 20px;
+}
+
+.customer-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.customer-table th, .customer-table td {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.customer-table th {
+  background-color: #004080;
+  color: #fff;
+}
+
+.customer-table tr:nth-child(even) {
+  background-color: #e6f2ff;
+}
+
+.customer-table tr:hover {
+  background-color: #cce0ff;
+}
+
+.view-details-btn {
+  background-color: #004080;
+  color: #fff;
+  padding: 6px 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.view-details-btn:hover {
+  background-color: #00264d;
+}
+
+.search-container {
+  margin: 15px 0;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.search-input {
+  padding: 8px 12px;
+  width: 280px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+.search-input:focus {
+  border-color: #4CAF50;
+  outline: none;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.3);
+}

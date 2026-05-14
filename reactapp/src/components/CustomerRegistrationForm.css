@@ -1,0 +1,257 @@
+.page-container {
+  border-radius: 12px;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.customer-form-container {
+  max-width: 500px;
+  margin: auto;
+  padding: 50px;
+  background: linear-gradient(to bottom, #ffffff, #d6ebff); 
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+}
+
+.customer-form-container h2 {
+  font-size: 24px;
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 700;
+  color: #1a2a3a;
+}
+
+.customer-form-container input,
+.customer-form-container select {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.customer-form-container input:focus,
+.customer-form-container select:focus {
+  border-color: #0066ff;
+  box-shadow: 0 0 5px rgba(0, 102, 255, 0.3);
+}
+
+.error-msg {
+  color: red;
+  font-size: 13px;
+  margin-bottom: 8px;
+}
+
+.success-msg {
+  color: green;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 8px;
+  background: #009966;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-primary:hover {
+  background: #007a52;
+}
+
+.btn-secondary {
+  width: 100%;
+  padding: 12px;
+  margin-top: 20px;
+  border: none;
+  border-radius: 8px;
+  background: #0066ff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-secondary:hover {
+  background: #004bcc;
+}
+
+.footer {
+  border-radius: 12px;
+  text-align: center;
+  margin-top: 50px;
+  padding: 20px;
+  background: linear-gradient(to bottom, #ffffff, #d6ebff);
+  border-top: 1px solid #ddd;
+  font-size: 14px;
+  color: #555;
+}
+
+.footer-disclaimer {
+  font-size: 12px;
+  color: #777;
+  margin-bottom: 15px;
+}
+
+.footer-links {
+  margin: 10px 0;
+}
+
+.footer-links a {
+  color: #007bff;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+}
+
+.footer-copy {
+  margin-top: 10px;
+  font-size: 13px;
+  color: #333;
+}
+.promo-banner {
+  background: linear-gradient(to bottom, #ffffff, #d6ebff); 
+  color: #3b9aff;
+  text-align: center;
+  padding: 40px 20px;
+  border-radius: 12px;
+  margin-bottom: 30px;
+}
+
+.promo-title {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #00ff80;
+}
+
+.promo-sub {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color:#3b9aff;
+}
+
+.promo-features {
+  margin-top: 20px;
+  text-align: left;
+  color: #000000;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.promo-features ul {
+  list-style: none;
+  padding: 0;
+}
+
+.promo-features li {
+  margin: 8px 0;
+  font-size: 1rem;
+}
+
+.btn-promo {
+  background: red;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+.btn-promo:hover {
+  background: darkred;
+}
+
+.banner {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.banner h1 {
+  font-size: 38px;
+  font-weight: 800;
+  color: #000;
+}
+
+.banner h1 .highlight {
+  color: #0066ff;
+}
+
+.banner p {
+  font-size: 16px;
+  margin-top: 10px;
+  color: #444;
+  line-height: 1.5;
+}
+
+.second-banner {
+  background: linear-gradient(to bottom, #ffffff, #d6ebff); 
+  text-align: center;
+  padding: 50px 20px;
+  border-radius: 12px;
+  margin: 40px 0;
+}
+
+.second-title {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #0056ff;
+  margin-bottom: 10px;
+}
+
+.highlight-blue {
+  color: #0072ff;
+}
+
+.second-subtitle {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0072ff;
+  margin-bottom: 20px;
+}
+
+.second-desc {
+  font-size: 1rem;
+  max-width: 800px;
+  margin: 0 auto;
+  color: #111;
+  line-height: 1.6;
+}
+
+.third-banner {
+  background: linear-gradient(to bottom, #ffffff, #d6ebff);
+  color: #0072ff;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 12px;
+  margin: 40px 0;
+}
+
+.third-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+.third-desc {
+  font-size: 1rem;
+  max-width: 750px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+

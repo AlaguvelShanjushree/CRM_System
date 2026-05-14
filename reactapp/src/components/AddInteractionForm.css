@@ -1,0 +1,190 @@
+.interaction-page {
+  background: linear-gradient(to right, #f0f8ff, #dceeff);
+  border-radius: 12px;
+  min-height: 100vh;
+  padding: 20px;
+    margin: 20px auto;
+
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.interaction-page-title {
+  text-align: center;
+  color:black; 
+  padding: 50px 20px;
+  font-size: 2.7rem;
+  margin-bottom: 10px;
+}
+
+.interaction-banner {
+  text-align: center;
+  padding: 50px 20px;
+  border-radius: 12px;
+  background-color: #004080;
+  color: #fff;
+  margin: 50px;
+  box-shadow: 0 4px 15px rgba(0, 64, 128, 0.25);
+}
+
+.interaction-banner h1 {
+  font-size: 2.2rem;
+  font-weight: bold;
+  margin: 0;
+    color: black; 
+
+}
+
+.interaction-banner p {
+  margin-top: 12px;
+  font-size: 1.1rem;
+  color: #e0f0ff; 
+}
+
+.interaction-form-container {
+  background: linear-gradient(to bottom, #ffffff, #d6ebff); 
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px 25px;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0, 64, 128, 0.08);
+}
+
+.interaction-form-container h2 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 2rem;
+  color: #004080;
+  border-bottom: 2px solid #cce0ff;
+  padding-bottom: 10px;
+}
+
+.interaction-form-container input,
+.interaction-form-container select,
+.interaction-form-container textarea {
+  width: 96%;
+  margin: 10px 0;
+  padding: 10px;
+  font-size: 15px;
+  border-radius: 8px;
+  border: 1px solid #b3d1ff;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+}
+
+.interaction-form-container input:focus,
+.interaction-form-container select:focus,
+.interaction-form-container textarea:focus {
+  border-color: #004080;
+  box-shadow: 0 0 6px rgba(0, 64, 128, 0.35);
+  outline: none;
+}
+
+.interaction-form-container textarea {
+  min-height: 50px;
+  resize: vertical;
+}
+
+.interaction-form-container button {
+  width: 100%;
+  padding: 14px;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  margin-top: 10px;
+}
+
+.interaction-form-container button:hover {
+  transform: translateY(-2px);
+}
+
+.interaction-form-container button:active {
+  transform: translateY(1px);
+  box-shadow: none;
+}
+
+.success-msg {
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #e6f7ff; 
+  color: #004080;
+  font-weight: 500;
+  text-align: center;
+}
+
+.error-msg {
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  background: #ffeaea;
+  color: #e74c3c;
+  font-weight: 500;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .interaction-banner {
+    padding: 35px 15px;
+  }
+  .interaction-banner h1 {
+    font-size: 1.8rem;
+  }
+  .interaction-form-container {
+    padding: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .interaction-banner h1 {
+    font-size: 1.5rem;
+  }
+  .interaction-banner p {
+    font-size: 1rem;
+  }
+  .interaction-form-container h2 {
+    font-size: 1.3rem;
+  }
+  .interaction-form-container input,
+  .interaction-form-container select,
+  .interaction-form-container textarea,
+  .interaction-form-container button {
+    font-size: 14px;
+    padding: 10px;
+  }
+}
+.customer-list-button-container {
+  margin: 1.5rem 0;
+  text-align: center;
+}
+
+.btn-customer-list {
+  background-color: #435aa4; 
+  color: white;
+  font-weight: 600;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-customer-list:hover {
+  background-color: #435aa4; 
+  transform: scale(1.05);
+}
+
+.interaction-form-container button {
+  background-color: #435aa4; 
+  color: white;
+  font-weight: 600;
+  padding: 0.5rem 1.5rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  margin-top: 1rem;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
